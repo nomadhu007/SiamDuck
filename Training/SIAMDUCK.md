@@ -6,6 +6,17 @@
 English summary: a modified copy of pollen-robotics/microduck_rl at commit `5cb94ac`. Changes: optional Feetech servo model on every joint
 (`MICRODUCK_SERVO_JSON`, `MICRODUCK_KP_FW`), local teacher checkpoints for VelStand distillation, and three evaluation scripts (`scripts/siamduck_*.py`).
 
+## 先取仿真网格（必须，本仓库不带 STL）
+
+仿真模型的 XML 引用了 `src/mjlab_microduck/robot/*/assets/` 下的 `*.stl`，本仓库只保留 XML 和 `.part` 说明文件。训练前从上游同一提交把网格拷进来：
+
+```bash
+git clone https://github.com/pollen-robotics/microduck_rl upstream
+git -C upstream checkout 5cb94ac
+cp upstream/src/mjlab_microduck/robot/microduck/assets/*.stl       src/mjlab_microduck/robot/microduck/assets/
+cp upstream/src/mjlab_microduck/robot/xl330_test_bench/assets/*.stl src/mjlab_microduck/robot/xl330_test_bench/assets/
+```
+
 ## 相对原版的改动
 
 | 文件 | 改动 |
@@ -64,4 +75,4 @@ Windows 的 PowerShell 里环境变量写成 `$env:MICRODUCK_SERVO_JSON = "C:/pa
 
 ## 许可
 
-代码 Apache License 2.0（[`LICENSE`](LICENSE)）；`*.stl` 模型文件版权属于 Pollen Robotics，CC BY-NC-SA 4.0（[`LICENSE-MODELS.md`](LICENSE-MODELS.md)）。
+代码 Apache License 2.0（[`LICENSE`](LICENSE)）。本仓库不带 `*.stl` 网格文件，它们版权属于 Pollen Robotics，CC BY-NC-SA 4.0（[`LICENSE-MODELS.md`](LICENSE-MODELS.md)）。

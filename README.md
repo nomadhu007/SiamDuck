@@ -41,6 +41,6 @@ SiamDuck 是一只小鸭子双足机器人：15 个飞特 HD-1910 总线舵机 +
 
 - `Deploy/` 和本仓库新增的脚本、文档：Apache License 2.0（见 [`LICENSE`](LICENSE)）。
 - `Training/` 是 [pollen-robotics/microduck_rl](https://github.com/pollen-robotics/microduck_rl)（Apache License 2.0）的修改版，改动清单见 [`Training/SIAMDUCK.md`](Training/SIAMDUCK.md)。
-- `Training/` 里的 3D 模型文件（`*.stl`）版权属于 Pollen Robotics，按 CC BY-NC-SA 4.0 许可（署名、非商业、相同方式共享），见 [`Training/LICENSE-MODELS.md`](Training/LICENSE-MODELS.md)。
+- 本仓库不带 3D 模型文件（`*.stl`）。仿真要用的网格属于 Pollen Robotics（CC BY-NC-SA 4.0，见 [`Training/LICENSE-MODELS.md`](Training/LICENSE-MODELS.md)），请从上游仓库取，做法见 [`Training/SIAMDUCK.md`](Training/SIAMDUCK.md)。
 
 Siam Robotics Technology Co., Ltd. · https://siamrobot.org/
