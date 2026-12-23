@@ -1,0 +1,20 @@
+{
+ "walk_p1aw6pw2ax25lr_it82500.onnx": {
+  "label": "行走 p1aw6pw2ax25lr it82500",
+  "slot": "walk",
+  "full_score": false,
+  "score": "仿真 6 指令通过率：台式机评 98.3%（过满分线），笔记本复评两次 97.5%，摔倒 0%（前进 87.5~90 / 后退 97.5~100 / 侧移 100 / 转 100）；满分线边缘；未上真机"
+ },
+ "walk_p1ax40lr2e5_it83500.onnx": {
+  "label": "行走 p1ax40lr2e5 it83500",
+  "slot": "walk",
+  "full_score": false,
+  "score": "仿真 6 指令通过率 95.4%、摔倒 0%（未满分，前进 87.5 / 后退 90 / 侧移 95）；未上真机"
+ },
+ "groundpick_kp8_it24000.onnx": {
+  "label": "捡东西 groundpick_kp8 it24000",
+  "slot": "groundpick",
+  "full_score": true,
+  "score": "仿真通过率 99.58%、摔倒 0%（满分）；未上真机"
+ }
+}

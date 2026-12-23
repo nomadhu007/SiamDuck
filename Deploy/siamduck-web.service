@@ -1,0 +1,15 @@
+[Unit]
+Description=SiamDuck management web page (port 8080)
+After=network.target
+
+[Service]
+User=radxa
+WorkingDirectory=/home/radxa/siamduck
+Environment=SIAMDUCK_HOME=/home/radxa/siamduck
+ExecStart=/home/radxa/siamduck/venv/bin/python /home/radxa/siamduck/duck_web.py --port 8080
+Restart=on-failure
+RestartSec=3
+Nice=5
+
+[Install]
+WantedBy=multi-user.target
