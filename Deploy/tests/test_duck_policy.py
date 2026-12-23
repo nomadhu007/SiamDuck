@@ -28,6 +28,8 @@ def imu_block(q_wxyz, gyro=(0, 0, 0)):
 
 def test_order_and_home_match_kissqy_contract():
     import json
+    if not (KISSQY / "deployment-contract.json").is_file():
+        pytest.skip("需要旁边放着 Microduck-kissqy 仓库才能对照它的接口文件")
     c = json.loads((KISSQY / "deployment-contract.json").read_text(encoding="utf-8"))
     names = {i: n for i, n, _ in db.JOINTS}
     assert [names[i] for i in dp.ORDER] == c["runtime_joint_order"]
