@@ -1,7 +1,7 @@
 # SiamDuck 训练说明
 
 这个目录是 [pollen-robotics/microduck_rl](https://github.com/pollen-robotics/microduck_rl)（Apache License 2.0）在提交 `5cb94ac` 上的修改版。
-框架本身怎么用（任务列表、训练、回放、导出）看原版 [`README.md`](README.md) 和 [`AGENTS.md`](AGENTS.md)；这里只写 SiamDuck 加了什么、怎么从训练走到部署。
+框架本身怎么用（任务列表、训练、回放、导出）看原版 [`README.md`](README.md)；这里只写 SiamDuck 加了什么、怎么从训练走到部署。
 
 English summary: a modified copy of pollen-robotics/microduck_rl at commit `5cb94ac`. Changes: optional Feetech servo model on every joint
 (`MICRODUCK_SERVO_JSON`, `MICRODUCK_KP_FW`), local teacher checkpoints for VelStand distillation, and three evaluation scripts (`scripts/siamduck_*.py`).
